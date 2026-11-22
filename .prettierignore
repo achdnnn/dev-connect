@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+build
+coverage
+playwright-report
+test-results
+package-lock.json
+supabase/.temp
+.env*
+# Dokumen spesifikasi adalah sumber kebenaran; jangan diformat otomatis.
+*.md

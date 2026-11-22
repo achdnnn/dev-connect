@@ -1,0 +1,3 @@
+-- Seed untuk lingkungan lokal Supabase CLI.
+-- Phase 0 belum memiliki katalog/data demo; migration adalah sumber kebenaran skema.
+-- Jangan menyimpan kredensial atau data produksi di file ini.
