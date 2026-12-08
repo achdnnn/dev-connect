@@ -8,5 +8,6 @@ test-results
 package-lock.json
 supabase/.temp
 .env*
+ui-ux-pro-max-skill
 # Dokumen spesifikasi adalah sumber kebenaran; jangan diformat otomatis.
 *.md

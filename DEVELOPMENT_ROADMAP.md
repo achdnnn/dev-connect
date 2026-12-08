@@ -23,13 +23,23 @@ Roadmap ini mengurutkan pekerjaan berdasarkan dependensi, bukan menjanjikan tang
 
 ## Phase 1 — Identity and profile (US-001, US-002, US-003)
 
-- [ ] Register/login/logout/reset password (Supabase Auth) dengan konfirmasi email.
-- [ ] Role dasar dan penolakan akun tersuspensi.
-- [ ] Profile CRUD dengan grant kolom.
-- [ ] Skills catalog dan user skills.
-- [ ] Policy RLS dan tes akses profil.
+- [x] Register/login/logout/reset password (Supabase Auth) dengan konfirmasi email.
+- [x] Role dasar dan penolakan akun tersuspensi.
+- [x] Profile CRUD dengan grant kolom.
+- [x] Skills catalog dan user skills.
+- [x] Policy RLS dan tes akses profil.
 
 **Exit criteria:** pengguna dapat membuat akun dan mengelola profil dengan aman.
+
+Catatan implementasi: unggah/file avatar ditunda karena Storage belum masuk fase ini. Kolom
+`avatar_path` sudah ada dan diberi grant, tetapi UI hanya menampilkan status avatar (read-only).
+
+Audit lanjutan: Server Actions ditempatkan di `src/actions/`, katalog skill di-seed dari
+`supabase/seed.sql`, respons rute autentikasi memakai `Cache-Control: private, no-store`, dan form
+mempunyai penanda required, `aria-describedby`/`aria-invalid`, ringkasan error, konfirmasi hapus,
+serta target sentuh minimal 44px. Next 16 memancarkan `no-store` pada header final rute dinamis;
+proxy dan callback tetap menetapkan `private, no-store`. Tipe database hasil generate masih
+menunggu Supabase lokal yang dapat dijalankan.
 
 ## Phase 2 — Project discovery and management (US-004 s.d. US-009)
 

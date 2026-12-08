@@ -6,9 +6,9 @@ test("beranda fondasi dapat dimuat tanpa error klien", async ({ page }) => {
 
   await page.goto("/");
 
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("DevConnect");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Temukan rekan tim");
   await expect(page.getByRole("navigation", { name: "Navigasi utama" })).toBeVisible();
-  await expect(page.getByText("Fase 0 — Fondasi teknis")).toBeVisible();
+  await expect(page.getByRole("link", { name: "Jelajahi Proyek" }).first()).toBeVisible();
   expect(pageErrors).toEqual([]);
 });
 
